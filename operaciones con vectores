@@ -145,4 +145,34 @@ def producto_escalar():
     print("Paso: 0.5*(8,2) = (4,1)")
     print("Resultado:", 0.5*A, "\n")
 
+# =========================================================
+# APLICACION PRACTICA (EDUCACION)
+# =========================================================
+
+def aplicacion_educacion():
+    print("\n===== APLICACION PRACTICA: EDUCACION =====\n")
+
+    # Estudiante A y B
+    A = np.array([3.5, 4.0, 2.8])
+    B = np.array([4.0, 3.5, 3.2])
+
+    print("Vector estudiante A (Matemáticas, Física, Programación):", A)
+    print("Vector estudiante B (Matemáticas, Física, Programación):", B)
+
+    # Suma
+    suma = A + B
+    print("\nSuma de vectores (rendimiento conjunto):", suma)
+
+    # Resta
+    resta = A - B
+    print("Diferencia de rendimiento (A - B):", resta)
+
+    # Producto por escalar
+    producto = 2 * A
+    print("Proyección de mejora (2A):", producto)
+
+    print("\nInterpretación:")
+    print("La suma permite ver el rendimiento combinado.")
+    print("La resta muestra en qué materias un estudiante supera a otro.")
+    print("El producto por escalar permite proyectar mejoras.")
 
