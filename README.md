@@ -1,18 +1,16 @@
 # vectores.py
 # Operaciones con Vectores
 
-## 📌 Información
+
 **Autor:** Suhayl Mariana Barrantes Alvarado  
 **Código:** 20252020027  
 **Materia:** Álgebra Lineal  
 **Universidad:** Universidad Distrital Francisco José de Caldas  
 **Profesor:** Alberto Acosta  
 
----
+## Descripción
 
-## 🧠 Descripción
-
-Este proyecto desarrolla operaciones básicas con vectores en dos y tres dimensiones:
+Este proyecto desarrolla las siguientes operaciones básicas con vectores en dos y tres dimensiones:
 
 - Suma de vectores  
 - Resta de vectores  
@@ -22,7 +20,7 @@ Los ejercicios se resuelven paso a paso tanto de forma manual como mediante prog
 
 ---
 
-## ⚙️ Tecnologías utilizadas
+## Tecnologías utilizadas
 
 - Python  
 - NumPy  
@@ -30,18 +28,11 @@ Los ejercicios se resuelven paso a paso tanto de forma manual como mediante prog
 
 ---
 
-## 📊 Funcionalidades
+## Funcionalidades
 
-✔ Resolución de 15 ejercicios  
-✔ Procedimiento paso a paso en consola  
-✔ Resultados automáticos  
-✔ Visualización gráfica de vectores  
+- Resolución de 15 ejercicios  
+- Procedimiento paso a paso en consola  
+- Resultados automáticos  
+- Visualización gráfica de vectores  
 
----
 
-## ▶️ Cómo ejecutar
-
-1. Instalar librerías:
-
-```bash
-pip install numpy matplotlib
