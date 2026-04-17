@@ -1,0 +1,148 @@
+# =========================================================
+# PROYECTO: OPERACIONES CON VECTORES
+# Autor: Suhayl Mariana Barrantes Alvarado
+# Materia: Álgebra Lineal
+# =========================================================
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+
+# =========================================================
+# SUMA DE VECTORES
+# =========================================================
+
+def suma_vectores():
+    print("===== SUMA DE VECTORES =====\n")
+
+    # Ejercicio 1
+    A = np.array([2,3])
+    B = np.array([4,1])
+    print("Ejercicio 1")
+    print("Paso 1: 2 + 4 =", 2+4)
+    print("Paso 2: 3 + 1 =", 3+1)
+    print("Resultado:", A + B, "\n")
+
+    # Ejercicio 2
+    A = np.array([1,5,2])
+    B = np.array([3,-2,4])
+    print("Ejercicio 2")
+    print("Paso 1: 1 + 3 =", 1+3)
+    print("Paso 2: 5 - 2 =", 5-2)
+    print("Paso 3: 2 + 4 =", 2+4)
+    print("Resultado:", A + B, "\n")
+
+    # Ejercicio 3
+    A = np.array([-2,4])
+    B = np.array([5,-3])
+    print("Ejercicio 3")
+    print("Paso 1: -2 + 5 =", -2+5)
+    print("Paso 2: 4 - 3 =", 4-3)
+    print("Resultado:", A + B, "\n")
+
+    # Ejercicio 4
+    A = np.array([0,2,1])
+    B = np.array([1,1,1])
+    print("Ejercicio 4")
+    print("Paso 1: 0 + 1 =", 0+1)
+    print("Paso 2: 2 + 1 =", 2+1)
+    print("Paso 3: 1 + 1 =", 1+1)
+    print("Resultado:", A + B, "\n")
+
+    # Ejercicio 5
+    A = np.array([7,-2])
+    B = np.array([-3,6])
+    print("Ejercicio 5")
+    print("Paso 1: 7 - 3 =", 7-3)
+    print("Paso 2: -2 + 6 =", -2+6)
+    print("Resultado:", A + B, "\n")
+
+
+# =========================================================
+# RESTA DE VECTORES
+# =========================================================
+
+def resta_vectores():
+    print("===== RESTA DE VECTORES =====\n")
+
+    # Ejercicio 1
+    A = np.array([5,4])
+    B = np.array([2,1])
+    print("Ejercicio 1")
+    print("Paso 1: 5 - 2 =", 5-2)
+    print("Paso 2: 4 - 1 =", 4-1)
+    print("Resultado:", A - B, "\n")
+
+    # Ejercicio 2
+    A = np.array([6,2,1])
+    B = np.array([1,1,1])
+    print("Ejercicio 2")
+    print("Paso 1: 6 - 1 =", 6-1)
+    print("Paso 2: 2 - 1 =", 2-1)
+    print("Paso 3: 1 - 1 =", 1-1)
+    print("Resultado:", A - B, "\n")
+
+    # Ejercicio 3
+    A = np.array([3,-2])
+    B = np.array([1,5])
+    print("Ejercicio 3")
+    print("Paso 1: 3 - 1 =", 3-1)
+    print("Paso 2: -2 - 5 =", -2-5)
+    print("Resultado:", A - B, "\n")
+
+    # Ejercicio 4
+    A = np.array([0,0,5])
+    B = np.array([2,1,3])
+    print("Ejercicio 4")
+    print("Paso 1: 0 - 2 =", 0-2)
+    print("Paso 2: 0 - 1 =", 0-1)
+    print("Paso 3: 5 - 3 =", 5-3)
+    print("Resultado:", A - B, "\n")
+
+    # Ejercicio 5
+    A = np.array([9,3])
+    B = np.array([4,7])
+    print("Ejercicio 5")
+    print("Paso 1: 9 - 4 =", 9-4)
+    print("Paso 2: 3 - 7 =", 3-7)
+    print("Resultado:", A - B, "\n")
+
+
+# =========================================================
+# PRODUCTO POR ESCALAR
+# =========================================================
+
+def producto_escalar():
+    print("===== PRODUCTO POR ESCALAR =====\n")
+
+    # Ejercicio 1
+    A = np.array([1,3])
+    print("Ejercicio 1")
+    print("Paso: 2*(1,3) = (2,6)")
+    print("Resultado:", 2*A, "\n")
+
+    # Ejercicio 2
+    A = np.array([4,5,6])
+    print("Ejercicio 2")
+    print("Paso: -1*(4,5,6) = (-4,-5,-6)")
+    print("Resultado:", -1*A, "\n")
+
+    # Ejercicio 3
+    A = np.array([-2,1])
+    print("Ejercicio 3")
+    print("Paso: 3*(-2,1) = (-6,3)")
+    print("Resultado:", 3*A, "\n")
+
+    # Ejercicio 4
+    A = np.array([5,5])
+    print("Ejercicio 4")
+    print("Paso: 0*(5,5) = (0,0)")
+    print("Resultado:", 0*A, "\n")
+
+    # Ejercicio 5
+    A = np.array([8,2])
+    print("Ejercicio 5")
+    print("Paso: 0.5*(8,2) = (4,1)")
+    print("Resultado:", 0.5*A, "\n")
+
+
